@@ -17,6 +17,7 @@ window-rule {
 }
 
 window-rule {
+    match app-id="luciole"
     match app-id="firefox"
     match app-id="waterfox"
     match app-id="zen"
